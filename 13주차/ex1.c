@@ -19,7 +19,7 @@ int main(void){
     int a[3] = {10,20,30};
     int *p = a;
 
-    printf("[main 험수]\n");
+    printf("[main 함수]\n");
 
     printf("a[0] = %d\n",a[0]);
     printf("p[0] = %d\n",p[0]);
